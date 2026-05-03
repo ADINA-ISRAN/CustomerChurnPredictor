@@ -203,8 +203,8 @@ This project demonstrates:
 
 ## 👨‍💻 Author
 
-* Architha Ojha
-* GitHub: https://github.com/ARCHITHAOJHA/CustomerChurnPredictor.git
+* ADINA ISRAN
+* GitHub: https://github.com/ADINA-ISRAN/CustomerChurnPredictor.git
 
 ---
 
